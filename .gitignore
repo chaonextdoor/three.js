@@ -2,3 +2,5 @@
 *.swp
 .project
 doc/_build
+config.bat
+node_modules
